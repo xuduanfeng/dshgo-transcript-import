@@ -1,6 +1,6 @@
 {
   "name": "dshgo-transcript-import",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "description": "Import an existing chat transcript into a brand-new DSH session as real session events. · 把已有聊天记录导入成一个全新的 DSH 会话。",
   "type": "module",
   "main": "./lib/plugin.js",
